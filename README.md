@@ -16,14 +16,14 @@ STV-FSANet classifies tracked regions in surveillance video as **fire**, **smoke
 
 ## Run the inference demo
 
-Download the [STV-FSANet verifier](https://github.com/ghimiredhikura/STV-FSANet/releases/download/v1.0.0/stv-fsanet-ctx32.pt) into `models/verifier/`. Run from the repository root and set `--detector-weights` to your compatible YOLO fire/smoke checkpoint. The default class IDs are 0 for fire and 1 for smoke.
+Download the [STV-FSANet verifier](https://github.com/ghimiredhikura/STV-FSANet/releases/download/v1.0.0/stv-fsanet-ctx32.pt) into `models/verifier/` and the [YOLO11l detector](https://github.com/ghimiredhikura/STV-FSANet/releases/download/yolo11l-v1.0.0/yolo11l-fire-smoke.pt) into `models/detector/`. Run from the repository root.
 
 ```bash
 python -m pip install -r requirements.txt "ultralytics>=8.3,<9"
-python infer_video.py --video demo/house4.mp4 --checkpoint models/verifier/stv-fsanet-ctx32.pt --detector-weights path/to/yolo-fire-smoke.pt --output runs/demo/house4.jsonl
+python infer_video.py --video demo/house4.mp4 --checkpoint models/verifier/stv-fsanet-ctx32.pt --detector-weights models/detector/yolo11l-fire-smoke.pt --output runs/demo/house4.jsonl
 ```
 
-The command writes timestamped track labels and boxes to `runs/demo/house4.jsonl`. [All four demo clips and observed outputs](demo/README.md)
+The command writes timestamped track labels and boxes to `runs/demo/house4.jsonl`. [All four demo clips and observed outputs](demo/README.md) · [Detector source and AGPL-3.0 terms](detector/README.md)
 
 ## Quick start
 
@@ -68,9 +68,9 @@ python eval.py --config configs/ctx32.yaml --checkpoint runs/ctx32/best.pt --spl
 
 Find accuracy, macro-F1, and the confusion matrix in `runs/ctx32/eval/`. For a larger temporal context, match the [build flag to the training config](docs/dataset.md#3-match-the-training-config).
 
-**Reproducibility.** The full study dataset and its original splits remain withheld. The training workflow uses a public-source subset. The video demo uses the trained 3.2 s verifier.
+**Reproducibility.** The full study dataset and its original splits remain withheld. The training workflow uses a public-source subset. The video demo uses the study’s custom YOLO11l detector and trained 3.2 s verifier.
 
-[MIT code license](LICENSE) · [CC BY 4.0 annotation license](annotations/LICENSE.md) · [Source attribution](docs/sample.md#source-attribution)
+[MIT project code license](LICENSE) · [CC BY 4.0 annotation license](annotations/LICENSE.md) · [Source attribution](docs/sample.md#source-attribution)
 
 ## Citation
 
