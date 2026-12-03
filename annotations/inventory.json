@@ -1,0 +1,57 @@
+{
+  "firesense": {
+    "videos": 34,
+    "tracks": 923,
+    "labels": {
+      "false_firesmoke": 618,
+      "smoke": 236,
+      "fire": 69
+    },
+    "observations": 20474,
+    "annotation_sha256": "00f42dda2767d05251506c3c8e0b89294b4ba24edabc8898f50a1a3b08e38e04"
+  },
+  "bilkent-visifire": {
+    "videos": 29,
+    "tracks": 834,
+    "labels": {
+      "smoke": 323,
+      "fire": 509,
+      "false_firesmoke": 2
+    },
+    "observations": 28875,
+    "annotation_sha256": "d407e89e2bd7718310670f5017f2538a2635044c14776b1f6b51c7a083bbfa2c"
+  },
+  "furg": {
+    "videos": 22,
+    "tracks": 1140,
+    "labels": {
+      "fire": 939,
+      "smoke": 106,
+      "false_firesmoke": 95
+    },
+    "observations": 34293,
+    "annotation_sha256": "b35a9c11a2a4a1d43602d2e36b9a3cc2bf4fecb21d054c4efe4e32a1fd0f6519"
+  },
+  "kmu": {
+    "videos": 36,
+    "tracks": 2092,
+    "labels": {
+      "fire": 1331,
+      "smoke": 418,
+      "false_firesmoke": 343
+    },
+    "observations": 99736,
+    "annotation_sha256": "4c4d81665207a6426ca1f09f4afe85abc69cacdd581395cf982e84bdea3693d8"
+  },
+  "smokenet-projectx": {
+    "videos": 609,
+    "tracks": 27064,
+    "labels": {
+      "smoke": 19243,
+      "fire": 6986,
+      "false_firesmoke": 835
+    },
+    "observations": 892181,
+    "annotation_sha256": "36c3194d3c48eeafd8d6ea04a4f9d99117ecb6ca5a8e7eb001d78ffb2ea537c2"
+  }
+}

@@ -1,0 +1,38 @@
+# Source media, local datasets and experiment outputs
+/source-videos/
+/data/
+/runs/
+/outputs/
+*.avi
+*.mp4
+!/demo/Car1.mp4
+!/demo/house4.mp4
+!/demo/testpos01.817.avi
+!/demo/negsVideo2.859.avi
+*.mkv
+*.mov
+*.wmv
+*.jpg
+*.jpeg
+*.png
+!/sample/tracklets/**/frames/*.png
+# Checkpoints are managed separately from the source tree
+/models/detector/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.engine
+*.npz
+*.zip
+*.tar
+*.gz
+!/annotations/*.jsonl.gz
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/

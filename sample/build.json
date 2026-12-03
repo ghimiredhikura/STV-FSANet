@@ -1,0 +1,36 @@
+{
+  "context_observations": 32,
+  "window_seconds": 3.2,
+  "target_fps": 10,
+  "minimum_observations": 5,
+  "seed": 42,
+  "format": "png",
+  "sources": [
+    "firesense",
+    "furg"
+  ],
+  "verified_source_videos": 56,
+  "missing_videos": [],
+  "video_counts": {
+    "test": 9,
+    "val": 5,
+    "train": 9
+  },
+  "tracklet_counts": {
+    "train": {
+      "fire": 3,
+      "smoke": 3,
+      "false_firesmoke": 3
+    },
+    "val": {
+      "fire": 3,
+      "smoke": 3,
+      "false_firesmoke": 3
+    },
+    "test": {
+      "fire": 3,
+      "smoke": 3,
+      "false_firesmoke": 3
+    }
+  }
+}

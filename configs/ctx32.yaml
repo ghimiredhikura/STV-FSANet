@@ -1,0 +1,53 @@
+seed: 42
+output_dir: runs/ctx32
+model:
+  repvit_name: repvit_m0_9
+  pretrained_backbone: true
+  use_appearance: true
+  use_geometry: true
+  crop_feat_dim: 128
+  geom_feat_dim: 64
+  app_hidden: 256
+  geo_hidden: 128
+  k_recent: 12
+  dropout: 0.2
+  num_classes: 3
+train:
+  epochs: 60
+  batch_size: 4
+  num_workers: 0
+  pin_memory: true
+  lr: 0.0001
+  weight_decay: 0.0001
+  use_amp: true
+  freeze_backbone_initial: true
+  unfreeze_backbone_epoch: 11
+  use_class_weights: true
+  class_weight_power: 1.0
+  normalize_class_weights: true
+  min_class_weight: 0.0
+  min_track_len: 5
+  prefix_mode: true
+  image_size: 128
+  sampling_mode: all
+  geom_k_window: 5
+  max_seq_len: 32
+  min_prefix_len: 5
+  max_prefix_count: 6
+val:
+  batch_size: 4
+  num_workers: 0
+  pin_memory: false
+  sampling_mode: all
+  max_seq_len: 32
+data:
+  train_manifest: data/fsav-32/manifests/train.jsonl
+  val_manifest: data/fsav-32/manifests/val.jsonl
+  test_manifest: data/fsav-32/manifests/test.jsonl
+  class_map:
+    0: 0
+    1: 1
+    2: 2
+inference:
+  min_track_len: 5
+  target_fps: 10

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use STV-FSANet or these FSAV annotations, please cite the published paper."
+title: STV-FSANet
+type: software
+preferred-citation:
+  type: article
+  title: "STV-FSANet: Track-Level Spatio-Temporal Verification for Fire and Smoke Alarm Validation in Video Surveillance"
+  authors:
+    - family-names: Ghimire
+      given-names: Deepak
+    - family-names: Kim
+      given-names: Donghoon
+    - family-names: Jo
+      given-names: Yeonho
+    - family-names: Lee
+      given-names: Eunhee
+    - family-names: Jeong
+      given-names: Sunghwan
+    - family-names: Kim
+      given-names: Byoungjun
+  journal: Sensors
+  year: 2026
+  volume: 26
+  issue: 15
+  doi: 10.3390/s26154970
+  url: https://www.mdpi.com/1424-8220/26/15/4970
+authors:
+  - family-names: Ghimire
+    given-names: Deepak
+  - family-names: Kim
+    given-names: Donghoon
+  - family-names: Jo
+    given-names: Yeonho
+  - family-names: Lee
+    given-names: Eunhee
+  - family-names: Jeong
+    given-names: Sunghwan
+  - family-names: Kim
+    given-names: Byoungjun
